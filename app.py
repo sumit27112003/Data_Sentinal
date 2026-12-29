@@ -247,7 +247,7 @@ def step_upload():
         S.df, S.fname = ml.coerce(ml.sample_df()), "sample"; S.pop("res", None); st.rerun()
     if df is None:
         st.markdown(WELCOME, unsafe_allow_html=True)
-        kpis([("Guided steps", "6"), ("Models to compare", "5"), ("Lessons + quizzes", "6"), ("Your data", "stays local")])
+        kpis([("Guided steps", "6"), ("Models to compare", "5"), ("Lessons + quizzes", "6"), ("Sample data", "included")])
         st.info("Upload a dataset (or load the sample) to begin.")
     else:
         kpis([("Rows", len(df)), ("Columns", df.shape[1]), ("Missing cells", int(df.isna().sum().sum())), ("Duplicate rows", int(df.duplicated().sum()))])
